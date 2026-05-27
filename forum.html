@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CQU Student Forum</title>
+    <link rel="stylesheet" href="styles.css">
+	<!-- to add icon for the webpage title -->
+	<link rel="icon" type="imagepng" href="cquniversity-logo.png"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+	<nav class ="navbar">
+		<div class="nav-container">
+		
+            <div class="logo">
+                <img src="cquniversity-logo.png" alt="CQU Logo">
+				CQU Student Forum
+            </div>
+            
+			<ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="forum.html" class="active">My Courses</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+			
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <div class="course-header">
+		<a href="index.html" class="back-link">← Back to All Courses</a>
+            <h1>COIS12036 - Human-Computer Interaction</h1>
+            <a href="post-question.html" class="button-purple"> + Ask a Question</a>
+        </div>
+		
+		<div class="forum-search-row">
+        <input type="text" class="forum-search" placeholder="Search this forum...">
+        <button class="button-yellow">Search</button>
+		</div>
+		
+		<!-- Scenario 2, browse and reply to threads-->
+        <div class="thread-list">
+
+            <div class="thread-card">
+			
+                <div class="thread-title">
+                    <h3>Need help with usability testing</h3>
+                    <span class="tag-assignment">Assignment Help</span>
+                </div>
+                <div class="thread-info">
+                    <span> Posted by: Chelsea</span>
+                    <span> Date: Today</span>
+                     <a href="forum.html" class="view-reply"><span>💬 Replies: 2</span></a>
+                </div>
+				
+                <p class="thread-preview">I'm doing a usability test for my assignment. How many participants do I need?</p>
+				
+				<div class="reply">
+				<textarea class="write-reply" placeholder="Write a reply..."></textarea>
+				<button class="button-purple">Post Reply</button>
+				</div>
+				
+			</div>
+
+          
+            <div class="thread-card">
+                <div class="thread-title">
+                    <h3>Summative vs Formative Evaluation?</h3>
+                    <span class="tag-exam">Exam Prep</span>
+                </div>
+                <div class="thread-info">
+                    <span>Posted by: Johanna</span>
+                    <span>Date: Yesterday</span>
+                    <a href="forum.html" class="view-reply"><span>💬 Replies: 3</span></a>
+                </div>
+                <p class="thread-preview">Can someone explain the difference between summative and formative evaluation?</p>
+				
+				<div class="reply">
+				<textarea class="write-reply" placeholder="Write a reply..."></textarea>
+				<button class="button-purple">Post Reply</button>
+				</div>
+				
+			</div>
+
+            <div class="thread-card">
+                <div class="thread-title">
+                    <h3>Best prototyping tools for beginners?</h3>
+                    <span class="tag-general">General</span>
+                </div>
+                <div class="thread-info">
+                    <span>Posted by: Aubrey</span>
+                    <span>Date: 2 days ago</span>
+                    <a href="forum.html" class="view-reply"><span>💬 Replies: 5</span></a>
+                </div>
+                <p class="thread-preview">What's the easiest prototyping tool to start with? Figma seems hard.</p>
+            
+				<div class="reply">
+					<textarea class="write-reply" placeholder="Write a reply..."></textarea>
+					<button class="button-purple">Post Reply</button>
+					</div>
+			</div>
+
+            <div class="thread-card">
+                <div class="thread-title">
+                    <h3>How to find participants for usability test?</h3>
+                    <span class="tag-assignment">Assignment Help</span>
+                </div>
+                <div class="thread-info">
+                    <span>Posted by: Azriel</span>
+                    <span>Date: 3 days ago</span>
+                    <a href="forum.html" class="view-reply"><span>💬 Replies: 1</span></a>
+                </div>
+                <p class="thread-preview">Where can I recruit participants for my usability test quickly?</p>
+				<div class="reply">
+				<textarea class="write-reply" placeholder="Write a reply..."></textarea>
+				<button class="button-purple">Post Reply</button>
+				</div>
+				
+			</div>
+        </div>
+    </main>
+
+<footer>
+	<p>© 2026 CQU Student Forum</p>
+</footer>
+
+</body>
+</html>

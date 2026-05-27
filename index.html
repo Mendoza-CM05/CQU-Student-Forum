@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CQU Student Forum</title>
+    <link rel="stylesheet" href="styles.css">
+	<!-- to add icon for the webpage title -->
+	<link rel="icon" type="imagepng" href="cquniversity-logo.png"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+	<nav class ="navbar">
+		<div class="nav-container">
+            <div class="logo">
+                <img src="cquniversity-logo.png" alt="CQU Logo">
+				CQU Student Forum
+            </div>
+			<ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="forum.html">My Courses</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <div class="hero">
+            <h1>Welcome to CQU Student Forum</h1>
+            <p>Ask questions, help peers, and learn together</p>
+        </div>
+
+        <!-- Search bar, for Scenario 3, searching and filtering -->
+        <div class="search-section">
+        <input type = "text" class = "search-bar" placeholder = "Search for a topic...">
+        <button class="button-yellow">Search</button>
+        </div>
+
+        <div class="filters">
+			
+			<div class="filter-group">
+			<label class="filter-label">Course</label>
+			<select class="filter-dropdown">
+				<option>All courses</option>
+				<option>COIT11222 - Programming Fundamentals</option>
+				<option>COIT11226 - Systems Analysis</option>
+				<option>COIT11237 - Database Design & Implementation</option>
+				<option>COIT11134 - Object Oriented Programming</option>
+				<option>COIS12036 - Human-Computer Interaction</option>
+				<option>COIT12206 - TCP/IP Principles and Protocols (HT1, 2026)</option>
+				<option>COIT11238 - Networked Infrastructure Foundations (HT2, 2025)</option>
+			</select>
+		    </div>
+
+            <div class="filter-group">
+			<label class="filter-label">Tag</label>
+			<select class="filter-dropdown">
+				<option>General</option>
+				<option>Assignment Help</option>
+				<option>Exam Prep</option>
+			</select>
+			</div>
+
+			<div class="filter-group">
+			<label class="filter-label">Date</label>
+			<select class="filter-dropdown">
+				<option>Anytime</option>
+				<option>Today</option>
+				<option>This Week</option>
+				<option>This Month</option>
+			</select>
+			</div>
+			
+			<div class="filter-group">
+			<label class="filter-label invisible-label">&nbsp;</label>  <!-- Invisible space  to aloign with the other filter option -->
+			<button class="button-outline">Apply Filters</button>
+			</div>
+			
+            
+        </div>
+
+        <!-- Course cards grid -->
+        <h2>My Courses</h2>
+        <div class="course-grid">
+            
+            <div class="course-box">
+                <h3>COIT11222</h3>
+                <p>Programming Fundamentals</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIT11226</h3>
+                <p>Systems Analysis</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIT11237</h3>
+                <p>Database Design</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIT11134</h3>
+                <p>Object Oriented Programming</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIS12036</h3>
+                <p>Human-Computer Interaction</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIT12206</h3>
+                <p>TCP/IP Principles</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+
+            <div class="course-box">
+                <h3>COIT11238</h3>
+                <p>Networked Infrastructure</p>
+                <a href="forum.html" class="button-viewforum">View Forum →</a>
+            </div>
+			
+        </div>
+		
+		<!-- recent activities -->
+		<div class="recent-section">
+			<h2>Recent Activities</h2>
+			<div class="activity-item">
+				<p><a href="forum.html" class="view-reply">🟡 <b>James</b> replied to "Need help with usability testing" </a></p>
+				<small>2 minutes ago</small>
+			</div>
+			<div class="activity-item">
+				<p><a href="forum.html" class="view-reply">🟡 <b>Chelsea</b> posted a new question </a></p>
+				<small>1 hour ago</small>
+			</div>
+			<div class="activity-item">
+				<p><a href="forum.html" class="view-reply">🟡 <b>Sarah </b>earned "Helpful Student" badge </a></p>
+				<small>3 hours ago</small>
+			</div>
+		</div>
+		
+    </main>
+
+<footer>
+	<p>© 2026 CQU Student Forum</p>
+</footer>
+
+</body>
+</html>

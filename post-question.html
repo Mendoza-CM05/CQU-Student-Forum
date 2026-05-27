@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CQU Student Forum</title>
+    <link rel="stylesheet" href="styles.css">
+	<!-- to add icon for the webpage title -->
+	<link rel="icon" type="imagepng" href="cquniversity-logo.png"> 
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+	<nav class ="navbar">
+		<div class="nav-container">
+
+            <div class="logo">
+                <img src="cquniversity-logo.png" alt="CQU Logo">
+				CQU Student Forum
+            </div>
+			
+			<ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="forum.html">My Courses</a></li>
+                <li><a href="#">Profile</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <main class="container">
+
+        <a href="forum.html" class="back-link">← Back to HCI Forum</a>
+		
+		<!-- Scenario 1, post a question-->
+        <div class="form-container">
+            <h1 class="form-title">Ask a Question</h1>
+
+            <form>
+                <label for="title">Title</label>
+                <input type="text" id="title" class="form-input" placeholder="e.g., How do I create a wireframe?">
+
+                <label for="description">Description</label>
+                <textarea id="description" class="form-textarea" placeholder="Describe your question in detail..."></textarea>
+
+                <label for="tag">Tag</label>
+                <select id="tag" class="form-select">
+				<option>General</option>
+                <option>Assignment Help</option>
+                <option>Exam Prep</option>
+                </select>
+
+                <label for="course">Course</label>
+				<select class="form-select">
+				<option>All courses</option>
+				<option>COIT11222 - Programming Fundamentals</option>
+				<option>COIT11226 - Systems Analysis</option>
+				<option>COIT11237 - Database Design & Implementation</option>
+				<option>COIT11134 - Object Oriented Programming</option>
+				<option>COIS12036 - Human-Computer Interaction</option>
+				<option>COIT12206 - TCP/IP Principles and Protocols (HT1, 2026)</option>
+				<option>COIT11238 - Networked Infrastructure Foundations (HT2, 2025)</option>
+				</select>
+
+                <div class="form-buttons">
+                <button type="submit" class="button-purple">Submit Question</button>
+                <button type="reset" class="button-outline">Cancel</button>
+                </div>
+
+                <p class="privacy-note">Your question will be visible to all students and staff in this course.</p>
+            </form>
+        </div>
+
+    </main>
+
+<footer>
+	<p>© 2026 CQU Student Forum</p>
+</footer>
+
+</body>
+</html>
